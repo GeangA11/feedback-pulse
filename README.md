@@ -37,4 +37,3 @@ npx wrangler deploy
 
 https://cloudflare-pm-feedback.geangosalexandru11.workers.dev/
 
-## Live Demo
