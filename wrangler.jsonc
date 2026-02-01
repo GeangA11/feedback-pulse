@@ -1,6 +1,6 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "lucky-grass-e6d8",
+	"name": "cloudflare-pm-feedback",
 	"main": "src/index.js",
 	"compatibility_date": "2026-01-28",
 	"observability": {
