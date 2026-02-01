@@ -1,0 +1,20 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "lucky-grass-e6d8",
+	"main": "src/index.js",
+	"compatibility_date": "2026-01-28",
+	"observability": {
+		"enabled": true
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "feedback-pulse-db",
+			"database_id": "45776d9d-864e-455f-8674-6ece81319f10",
+			"remote": true
+		}
+	],
+	"ai": {
+		"binding": "AI"
+	}
+}
